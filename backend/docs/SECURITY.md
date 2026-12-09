@@ -1,0 +1,2 @@
+# Security notes
+JWTs are issuer/audience checked; access tokens are short-lived; refresh tokens rotate and are stored hashed. Password reset tokens are random, hashed, single-use and expire. Login lockout is implemented. Never log secrets. Use HTTPS, secure cookies, explicit CORS, secret management, backups and dependency scanning in production. Audit logs must be access-restricted and should be exported to append-only storage for stronger tamper resistance.

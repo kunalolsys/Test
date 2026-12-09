@@ -1,0 +1,20 @@
+import { Router } from "express";
+import { authenticate } from "../middlewares/auth.middleware.js";
+import auth from "./auth.routes.js";
+import users from "./user.routes.js";
+import roles from "./roles.routes.js";
+import permissions from "./permissions.routes.js";
+import audit from "./audit.routes.js";
+import inventory from "./inventory.routes.js";
+import production from "./production.routes.js";
+
+const r = Router();
+r.use("/auth", auth);
+r.use(authenticate);
+r.use("/users", users);
+r.use("/roles", roles);
+r.use("/permissions", permissions);
+r.use("/audit-logs", audit);
+r.use("/inventory", inventory);
+r.use("/erp", production);
+export default r;
