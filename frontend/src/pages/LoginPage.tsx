@@ -31,7 +31,7 @@ export const LoginPage: React.FC = () => {
 
   return (
     <AuthLayout
-      title="HMQ Shoes Venture ERP"
+      title="JSA CRM"
       subtitle="Sign in to access Sole Manufacturing, Raw Material Ledger, Floor Job Cards, and Dispatch."
     >
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
